@@ -1,0 +1,32 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+main{
+    text-align: center;
+    background-image:url(https://images.pexels.com/photos/531880/pexels-photo-531880.jpeg) ;
+    background-size: cover;
+    padding: 50px;
+    color: rgb(250,250,250);
+}
+h1{
+    display: block;
+    padding: 10px 20px;
+    background-color: rgba(50,50,50,.5);
+    width: 15%;
+    margin-left: 45%;
+}
+a{
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: rgb(0,170,0);
+    border: 1px solid rgba(0,0,0,.4);
+    width: 10%;
+    margin-left: 47.5%;
+    margin-top: 10px;
+}
+a:hover {
+    box-shadow: 5px 5px 5px black;
+    color: rgba(0,50,0,.5);
+}
